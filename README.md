@@ -14,3 +14,11 @@ Websites, mobile apps and custom software for hotels and businesses.
 ## About this repository
 
 `index.html` is the portfolio page. Open it in a browser to view it, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main`) to publish it as a website.
+
+## Sample projects
+
+- [Zaika Junction — sample restaurant website](https://github.com/Bikramjeet1998/zaika-junction-restaurant)
+- [Sadda Pind Dhaba — sample dhaba website](https://github.com/Bikramjeet1998/sadda-pind-dhaba)
+- [Glow Bride Studio — sample bridal salon website](https://github.com/Bikramjeet1998/glow-bride-studio)
+- [Aura Luxury Salon — sample luxury salon website](https://github.com/Bikramjeet1998/aura-luxury-salon)
+- [IronCore Fitness — sample premium gym website](https://github.com/Bikramjeet1998/ironcore-fitness)
